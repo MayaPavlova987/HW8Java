@@ -47,16 +47,17 @@ public class StatsServiceTest {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
 
-        long expected =5; //ниже 15
+        long expected = 5; //ниже 15
         long actual = service.monthBelowAverage(sales);
         Assertions.assertEquals(expected, actual);
     }
+
     @Test
-    public void shouldFindMonthHigherAverage(){
+    public void shouldFindMonthHigherAverage() {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
 
-        long expected =5;   //выше 15
+        long expected = 5;   //выше 15
         long actual = service.monthHigherAverage(sales);
         Assertions.assertEquals(expected, actual);
 

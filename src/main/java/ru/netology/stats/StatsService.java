@@ -53,11 +53,12 @@ public class StatsService {
         }
         return counter;
     }
-    public int monthHigherAverage(long[] sales){
+
+    public int monthHigherAverage(long[] sales) {
         int counter = 0;
         long average = averageSale(sales);
         for (long sale : sales) {
-            if(sale>average){
+            if (sale > average) {
                 counter++;
             }
         }
